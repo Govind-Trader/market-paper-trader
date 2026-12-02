@@ -51,40 +51,6 @@
         "vol_ratio": "1.89x (Rng)"
     },
     {
-        "entry_time": "2026-09-17 11:10:00",
-        "exit_time": "2026-09-17 12:05:00",
-        "date": "2026-09-17",
-        "asset": "AXISBANK",
-        "side": "BEARISH_SWEEP",
-        "spread": "1250 PE / 1230 PE",
-        "entry_price": 1251.0,
-        "exit_price": 1254.5,
-        "initial_sl": 1254.5,
-        "target": 1244.7,
-        "entry_premium": 5.0,
-        "outcome": "STOP_LOSS",
-        "capital_deployed": 55000,
-        "net_pnl": -4495.0,
-        "vol_ratio": "1.85x (Vol)"
-    },
-    {
-        "entry_time": "2026-09-30 14:25:00",
-        "exit_time": "2026-10-01 09:15:00",
-        "date": "2026-09-30",
-        "asset": "AXISBANK",
-        "side": "BEARISH_SWEEP",
-        "spread": "1230 PE / 1210 PE",
-        "entry_price": 1228.8,
-        "exit_price": 1228.8,
-        "initial_sl": 1233.68,
-        "target": 1220.01,
-        "entry_premium": 5.0,
-        "outcome": "TRAILING_SL",
-        "capital_deployed": 55000,
-        "net_pnl": 2380.0,
-        "vol_ratio": "2.55x (Vol)"
-    },
-    {
         "entry_time": "2026-11-19 09:40:00",
         "exit_time": "2026-11-19 12:25:00",
         "date": "2026-11-19",
@@ -95,10 +61,10 @@
         "exit_price": 25358.35,
         "initial_sl": 25084.63,
         "target": 25430.06,
-        "entry_premium": 46.65,
+        "entry_premium": 48.0,
         "outcome": "EXPIRED",
         "capital_deployed": 45000,
-        "net_pnl": 302.5,
+        "net_pnl": 152.5,
         "vol_ratio": "2.26x (Rng)"
     }
 ]
