@@ -34,6 +34,23 @@
         "vol_ratio": "2.17x (Vol)"
     },
     {
+        "entry_time": "2026-12-03 13:05:00",
+        "exit_time": "2026-12-03 15:25:00",
+        "date": "2026-12-03",
+        "asset": "BANKNIFTY",
+        "side": "BULLISH_SWEEP",
+        "spread": "63100 CE / 63300 CE",
+        "entry_price": 63118.05,
+        "exit_price": 63275.7,
+        "initial_sl": 62921.71,
+        "target": 63471.47,
+        "entry_premium": 105.05,
+        "outcome": "EXPIRED",
+        "capital_deployed": 50000,
+        "net_pnl": -8.25,
+        "vol_ratio": "1.69x (Rng)"
+    },
+    {
         "entry_time": "2026-11-19 09:40:00",
         "exit_time": "2026-11-19 12:25:00",
         "date": "2026-11-19",
@@ -51,6 +68,23 @@
         "vol_ratio": "1.89x (Rng)"
     },
     {
+        "entry_time": "2026-12-03 11:00:00",
+        "exit_time": "2026-12-03 11:55:00",
+        "date": "2026-12-03",
+        "asset": "SBIN",
+        "side": "BULLISH_SWEEP",
+        "spread": "1125 CE / 1135 CE",
+        "entry_price": 1123.9,
+        "exit_price": 1116.6,
+        "initial_sl": 1116.6,
+        "target": 1137.04,
+        "entry_premium": 2.5,
+        "outcome": "STOP_LOSS",
+        "capital_deployed": 50000,
+        "net_pnl": -2745.0,
+        "vol_ratio": "1.9x (Vol)"
+    },
+    {
         "entry_time": "2026-11-19 09:40:00",
         "exit_time": "2026-11-19 12:25:00",
         "date": "2026-11-19",
@@ -66,5 +100,22 @@
         "capital_deployed": 45000,
         "net_pnl": 152.5,
         "vol_ratio": "2.26x (Rng)"
+    },
+    {
+        "entry_time": "2026-12-03 13:05:00",
+        "exit_time": "2026-12-03 15:25:00",
+        "date": "2026-12-03",
+        "asset": "NIFTY",
+        "side": "BULLISH_SWEEP",
+        "spread": "25550 CE / 25650 CE",
+        "entry_price": 25539.45,
+        "exit_price": 25648.75,
+        "initial_sl": 25475.57,
+        "target": 25654.44,
+        "entry_premium": 49.15,
+        "outcome": "EXPIRED",
+        "capital_deployed": 45000,
+        "net_pnl": 88.75,
+        "vol_ratio": "1.59x (Rng)"
     }
 ]
