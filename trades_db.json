@@ -163,10 +163,10 @@
         "exit_price": 25358.35,
         "initial_sl": 25084.63,
         "target": 25430.06,
-        "entry_premium": 15.0,
+        "entry_premium": 55.25,
         "outcome": "EXPIRED",
         "capital_deployed": 45000,
-        "net_pnl": 755.0,
+        "net_pnl": 182.5,
         "vol_ratio": "2.26x (Rng)"
     },
     {
@@ -180,10 +180,10 @@
         "exit_price": 25654.44,
         "initial_sl": 25475.57,
         "target": 25654.44,
-        "entry_premium": 49.3,
+        "entry_premium": 44.4,
         "outcome": "TARGET_HIT",
         "capital_deployed": 45000,
-        "net_pnl": 253.75,
+        "net_pnl": 193.75,
         "vol_ratio": "1.59x (Rng)"
     },
     {
@@ -197,10 +197,10 @@
         "exit_price": 25818.72,
         "initial_sl": 25636.69,
         "target": 25818.72,
-        "entry_premium": 51.15,
+        "entry_premium": 52.1,
         "outcome": "TARGET_HIT",
         "capital_deployed": 45000,
-        "net_pnl": 28.75,
+        "net_pnl": -0.0,
         "vol_ratio": "1.5x (Rng)"
     },
     {
@@ -214,10 +214,10 @@
         "exit_price": 25633.84,
         "initial_sl": 25633.84,
         "target": 25806.9,
-        "entry_premium": 48.3,
+        "entry_premium": 50.8,
         "outcome": "STOP_LOSS",
         "capital_deployed": 45000,
-        "net_pnl": -573.75,
+        "net_pnl": -447.5,
         "vol_ratio": "1.97x (Rng)"
     },
     {
@@ -231,10 +231,10 @@
         "exit_price": 25643.15,
         "initial_sl": 25576.73,
         "target": 25774.32,
-        "entry_premium": 48.8,
+        "entry_premium": 52.8,
         "outcome": "EXPIRED",
         "capital_deployed": 45000,
-        "net_pnl": -148.75,
+        "net_pnl": -131.25,
         "vol_ratio": "1.4x (Rng)"
     },
     {
