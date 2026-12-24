@@ -153,6 +153,23 @@
         "vol_ratio": "1.69x (Vol)"
     },
     {
+        "entry_time": "2026-12-24 11:05:00",
+        "exit_time": "2026-12-24 13:50:00",
+        "date": "2026-12-24",
+        "asset": "LT",
+        "side": "BULLISH_SWEEP",
+        "spread": "4220 CE / 4260 CE",
+        "entry_price": 4218.0,
+        "exit_price": 4226.9,
+        "initial_sl": 4204.13,
+        "target": 4242.97,
+        "entry_premium": 10.0,
+        "outcome": "EXPIRED",
+        "capital_deployed": 60000,
+        "net_pnl": 1980.0,
+        "vol_ratio": "1.65x (Vol)"
+    },
+    {
         "entry_time": "2026-11-19 09:40:00",
         "exit_time": "2026-11-19 12:25:00",
         "date": "2026-11-19",
